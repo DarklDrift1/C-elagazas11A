@@ -137,8 +137,8 @@ namespace Feladat
             Console.WriteLine("8. feladat: ");
             Console.WriteLine("-----------------");
             Console.Write("Kérem adjon meg egy számot: ");
-            char ch = char.Parse(Console.Read().ToString());
-            if (char.IsNumber(ch))
+            string chr = Console.ReadLine();
+            if (char.IsNumber(chr[0]))
             {
                 Console.WriteLine("A karakter szám");
             }
@@ -146,6 +146,33 @@ namespace Feladat
             {
                 Console.WriteLine("A karakter betű");
             }
+
+            Console.WriteLine("9. feladat: ");
+            Console.WriteLine("-----------------");
+            Console.Write("Kérem adja meg a jelszót: ");
+            string password_secret = "titok123";
+            string password_guess = Console.ReadLine();
+            if (password_guess == password_secret)
+            {
+                Console.WriteLine("Sikeres azonosítás!");
+            }
+            else
+            {
+                Console.WriteLine("Sikertelen azonosítás!");
+            }
+
+            Console.WriteLine("10. feladat: ");
+            Console.WriteLine("-----------------");
+            Console.WriteLine("Kérem adjon meg három számot: ");
+            List<int> list = new List<int>();
+            for (int i = 0; i < 3; i++)
+            {
+                Console.WriteLine($"{i}. szám: ");
+                list.Add(int.Parse(Console.ReadLine()));
+            }
+            list.Sort();
+            list.Reverse();
+            Console.WriteLine($"A 3 számközül a legnagyobb az {list[0]}");
         }
     }
 }

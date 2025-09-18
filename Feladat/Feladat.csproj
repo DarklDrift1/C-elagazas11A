@@ -43,14 +43,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Feladat6.cs" />
-    <Compile Include="Feladat5.cs" />
-    <Compile Include="Feladat4.cs" />
-    <Compile Include="Feladat2.cs" />
-    <Compile Include="Feladat3.cs" />
     <Compile Include="Feladatok.cs" />
-    <Compile Include="Feladat7.cs" />
-    <Compile Include="Feladat8.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
