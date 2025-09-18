@@ -101,6 +101,25 @@ namespace Feladat
             {
                 Console.WriteLine($"JELES");
             }
+
+            Console.WriteLine("6. feladat: ");
+            Console.WriteLine("-----------------");
+            Random rnd = new Random();
+            number = rnd.Next(1, 50);
+            Console.Write("Kérem adjon meg egy számot (1-50): ");
+            int guessnumber = int.Parse(Console.ReadLine());
+            if (guessnumber == number)
+            {
+                Console.WriteLine($"ELTALÁLTA");
+            }
+            else if (guessnumber > number)
+            {
+                Console.WriteLine("A szám kisebb...");
+            }
+            else
+            {
+                Console.WriteLine("A szám nagyobb...");
+            }
         }
     }
 }
