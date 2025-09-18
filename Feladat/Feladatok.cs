@@ -40,6 +40,33 @@ namespace Feladat
             {
                 Console.WriteLine($"A szám ({number}) nulla");
             }
+
+            Console.WriteLine("3. feladat:");
+            Console.WriteLine("-----------------");
+            Console.Write("Kérem adjon meg egy számot (1-12): ");
+            int month = int.Parse(Console.ReadLine());
+            string evszak = "";
+            if (month == 0 || month > 12)
+            {
+                Console.WriteLine($"Hiba: 1");
+            }
+            if (month == 12 || month <= 2)
+            {
+                evszak = "TÉL";
+            }
+            else if (month >= 3 && month <= 5)
+            {
+                evszak = "TAVASZ";
+            }
+            else if (month >= 6 && month <= 8)
+            {
+                evszak = "NYÁR";
+            }
+            else if (month >= 9 && month <= 11)
+            {
+                evszak = "ŐSZ";
+            }
+            Console.WriteLine($"Az évszak {evszak}");
         }
     }
 }
