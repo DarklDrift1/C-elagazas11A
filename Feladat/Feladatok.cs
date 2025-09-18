@@ -167,7 +167,7 @@ namespace Feladat
             List<int> list = new List<int>();
             for (int i = 0; i < 3; i++)
             {
-                Console.WriteLine($"{i}. szám: ");
+                Console.WriteLine($"{i+1}. szám: ");
                 list.Add(int.Parse(Console.ReadLine()));
             }
             list.Sort();
