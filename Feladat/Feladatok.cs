@@ -23,6 +23,23 @@ namespace Feladat
             {
                 Console.WriteLine($"A szám ({number}) páratlan");
             }
+
+            Console.WriteLine("2. feladat:");
+            Console.WriteLine("-----------------");
+            Console.Write("Kérem adjon meg egy számot: ");
+            number = int.Parse(Console.ReadLine());
+            if (number > 0)
+            {
+                Console.WriteLine($"A szám ({number}) pozitív");
+            }
+            else if (number < 0)
+            {
+                Console.WriteLine($"A szám ({number}) negatív");
+            }
+            else
+            {
+                Console.WriteLine($"A szám ({number}) nulla");
+            }
         }
     }
 }
