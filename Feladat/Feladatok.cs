@@ -120,6 +120,19 @@ namespace Feladat
             {
                 Console.WriteLine("A szám nagyobb...");
             }
+
+            Console.WriteLine("7. feladat: ");
+            Console.WriteLine("-----------------");
+            Console.Write("Kérem adjon meg egy számot: ");
+            number = int.Parse(Console.ReadLine());
+            if (number % 2 == 0 && number > 0)
+            {
+                Console.WriteLine($"A szám ({number}) páros és pozitív");
+            }
+            else
+            {
+                Console.WriteLine($"A szám ({number}) NEM páros és pozitív");
+            }
         }
     }
 }
