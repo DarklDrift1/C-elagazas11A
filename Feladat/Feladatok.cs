@@ -80,6 +80,27 @@ namespace Feladat
             {
                 Console.WriteLine("Ön MÉG NEM SZAVAZHAT");
             }
+
+            Console.WriteLine("5. feladat: ");
+            Console.WriteLine("-----------------");
+            Console.Write("Kérem adja meg az osztályzatát (1-5): ");
+            number = int.Parse(Console.ReadLine());
+            if (number == 1 || number == 2)
+            {
+                Console.WriteLine($"ELÉGTELEN");
+            }
+            else if (number == 3)
+            {
+                Console.WriteLine($"ELÉGSÉGES");
+            }
+            else if (number == 4)
+            {
+                Console.WriteLine($"JÓ");
+            }
+            else if (number == 5)
+            {
+                Console.WriteLine($"JELES");
+            }
         }
     }
 }
