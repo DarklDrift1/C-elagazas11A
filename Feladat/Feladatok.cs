@@ -67,6 +67,19 @@ namespace Feladat
                 evszak = "ŐSZ";
             }
             Console.WriteLine($"Az évszak {evszak}");
+
+            Console.WriteLine("4. feladat: ");
+            Console.WriteLine("-----------------");
+            Console.Write("Kérem adja meg az életkorát: ");
+            int age = int.Parse(Console.ReadLine());
+            if (age >= 18)
+            {
+                Console.WriteLine("Ön SZAVAZHAT");
+            }
+            else
+            {
+                Console.WriteLine("Ön MÉG NEM SZAVAZHAT");
+            }
         }
     }
 }
