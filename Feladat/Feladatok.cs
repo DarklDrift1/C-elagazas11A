@@ -133,6 +133,19 @@ namespace Feladat
             {
                 Console.WriteLine($"A szám ({number}) NEM páros és pozitív");
             }
+
+            Console.WriteLine("8. feladat: ");
+            Console.WriteLine("-----------------");
+            Console.Write("Kérem adjon meg egy számot: ");
+            char ch = char.Parse(Console.Read().ToString());
+            if (char.IsNumber(ch))
+            {
+                Console.WriteLine("A karakter szám");
+            }
+            else
+            {
+                Console.WriteLine("A karakter betű");
+            }
         }
     }
 }
