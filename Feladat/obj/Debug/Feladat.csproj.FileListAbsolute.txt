@@ -1,0 +1,2 @@
+C:\Users\nagym\source\repos\Feladat\Feladat\obj\Debug\Feladat.csproj.AssemblyReference.cache
+C:\Users\nagym\source\repos\Feladat\Feladat\obj\Debug\Feladat.csproj.CoreCompileInputs.cache
